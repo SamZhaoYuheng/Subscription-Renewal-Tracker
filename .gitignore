@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.db
+*.db-*
+.agents/
+.DS_Store
+*.pdf
+*.csv
+!demo.csv
+.streamlit/secrets.toml

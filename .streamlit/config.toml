@@ -1,0 +1,17 @@
+[server]
+address="127.0.0.1"
+showEmailPrompt=false
+enableAgentApi=false
+maxUploadSize=10
+fileWatcherType="none"
+[browser]
+serverAddress="127.0.0.1"
+gatherUsageStats=false
+[client]
+toolbarMode="minimal"
+showErrorDetails="none"
+[theme]
+base="light"
+primaryColor="#08796B"
+textColor="#123043"
+secondaryBackgroundColor="#EFF6F5"
